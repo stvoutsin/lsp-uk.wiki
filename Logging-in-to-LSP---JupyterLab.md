@@ -1,4 +1,4 @@
-## Logging in to LSP - JupyterLab
+## How to Log in to Nublado
 
 The following contains instructions on logging in to the JupyterLab service of the LSST Science Platform (Nublado)
 
